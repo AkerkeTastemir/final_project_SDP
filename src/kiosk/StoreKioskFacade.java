@@ -74,6 +74,8 @@ public class StoreKioskFacade {
             // 6. Update inventory
             inventoryManager.reduceStock(productId);
 
+            inventoryManager.printStock();
+
             // 7. (Pattern 3: Observer) Notify sales dashboard
             salesData.notifyObservers(product, finalPrice);
 
