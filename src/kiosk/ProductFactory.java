@@ -1,7 +1,6 @@
 package kiosk;
 
 // PATTERN 5: FACTORY METHOD
-// Responsible for creating Product objects of different types.
 
 interface Product {
     String getProductId();

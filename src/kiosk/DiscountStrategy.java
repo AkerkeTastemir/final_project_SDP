@@ -1,7 +1,6 @@
 package kiosk;
 
 // PATTERN 2: STRATEGY
-// (Your responsibility, Akerke, all in one file)
 
 // 1. Strategy Interface
 public interface DiscountStrategy {
